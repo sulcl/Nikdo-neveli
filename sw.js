@@ -1,7 +1,7 @@
 /* Nikdo nevelí — offline cache.
-   Při každém publikování zvyš číslo cache (nikdo-neveli-v3 -> nikdo-neveli-v4 ...),
+   Při každém publikování zvyš číslo cache (nikdo-neveli-v4 -> nikdo-neveli-v5 ...),
    jinak se nainstalované aplikaci nová verze nenabídne. */
-const CACHE = 'nikdo-neveli-v3';
+const CACHE = 'nikdo-neveli-v4';
 const ASSETS = ['./', 'index.html', 'manifest.webmanifest', 'icon.svg'];
 
 self.addEventListener('install', (event) => {
